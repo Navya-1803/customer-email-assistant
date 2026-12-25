@@ -1,0 +1,40 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# Python testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+logs/
+
+# Gmail OAuth credentials
+credentials/*
+!credentials/.gitkeep
+
+# Local application data
+local_storage/*
+!local_storage/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
